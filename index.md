@@ -1,15 +1,15 @@
 ---
-title: YOUR NAME
+title: Danil Levchenko
 ---
 
-# Hi, I'm YOUR NAME 👋
+# Hi, I'm Danil Levchenko 👋
 
-Computer Engineering student at **Bahçeşehir University**.
+Artificial Intelligence Engineering student at **Bahçeşehir University**.
 This page collects the data structures and algorithms I implemented in **C++** in *CMP2003 – Data Structures & Algorithms* (2026–2027).
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 
-📫 [GitHub](https://github.com/YOUR-USERNAME) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · your.email@example.com
+📫 [GitHub](https://github.com/num484)
 
 ---
 
@@ -17,17 +17,13 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 | Lab | Topic | What I built | Code |
 |:---:|-------|--------------|:----:|
-| 1 | Git Introduction | My first repository, commits and pushes | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab01-git-introduction) |
-| 2 | Functions & Arrays | C++ functions working on arrays | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab02-functions-arrays) |
-| 3 | Complexity Analysis | Measured O(n), O(n²), O(log n) algorithms | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab03-complexity-analysis) |
-| 4 | Array List | A dynamic array list: insert, remove, search | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab04-array-list) |
-| 5 | Linked List | Singly linked list: inserts, delete, deep copy | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab05-linked-list) |
-| 6 | Array-Based Linked List & Recursion | A linked list inside an array; recursive functions | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
-| 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, bracket checker | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab07-stacks-queues) |
-| 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab08-searching-hashing) |
-| 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab09-sorting) |
-
-> Delete the rows of labs you did not do, and edit "What I built" in your own words.
+| 1 | Git & C++ Review | Set up my Git workflow and implemented core C++ functions with unit tests | [view](https://github.com/num484/num484.github.io/tree/main/labs/lab01-git-introduction) |
+| 4 | Array List | Built a dynamic array-based list supporting insertion, deletion, and element lookup | [view](https://github.com/num484/num484.github.io/tree/main/labs/lab04-array-list) |
+| 5 | Linked List | Implemented a singly linked list with node insertion, removal, traversal, and deep copy | [view](https://github.com/num484/num484.github.io/tree/main/labs/lab05-linked-list) |
+| 6 | Array-Based Linked List & Recursion | Simulated a linked list using static array indices and solved problems recursively | [view](https://github.com/num484/num484.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
+| 7 | Stacks & Queues | Built array and linked-list stacks, circular and linked queues, and a balanced-bracket checker | [view](https://github.com/num484/num484.github.io/tree/main/labs/lab07-stacks-queues) |
+| 8 | Searching & Hashing | Coded sequential, binary, and interpolation search alongside hash table operations | [view](https://github.com/num484/num484.github.io/tree/main/labs/lab08-searching-hashing) |
+| 9 | Sorting | Implemented selection, insertion, merge, and quick sort from scratch without STL sorting helpers | [view](https://github.com/num484/num484.github.io/tree/main/labs/lab09-sorting) |
 
 ---
 
@@ -52,4 +48,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ## 💡 My favorite lab
 
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
+My favorite assignment was **Lab 9 (Sorting)** because implementing selection, insertion, merge, and quick sort from scratch in C++ made the trade-offs between O(n²) and O(n log n) algorithms concrete. The trickiest part was getting index boundaries right in `merge` and `partition` without relying on STL helpers or causing out-of-bounds access. Writing them manually gave me a much clearer understanding of divide-and-conquer logic and in-place array manipulation.
